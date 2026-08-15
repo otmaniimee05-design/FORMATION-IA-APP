@@ -1,0 +1,301 @@
+ID,Age,Sexe,Salaire,Ville,Marie,Experience,Enfants,Achat
+1,62.0,Homme,31024.0,Annaba,Oui,1,5,Oui
+2,56.0,homme,93082.0,Alger,Oui,27,1,Oui
+3,23.0,Homme,27446.0,Béjaïa,Non,1,0,NON
+4,32.0,Femme,43210.0,Oran,Oui,5,2,Oui
+5,46.0,HOMME,65541.0,Skikda,Oui,11,0,Oui
+6,56.0,Homme,87164.0,Tlemcen,Oui,24,5,Oui
+7,45.0,HOMME,80558.0,Algre,Oui,22,2,Oui
+8,36.0,Homme,46217.0,,oui,6,2,Oui
+9,44.0,Homme,90496.0,Constantine,Oui,21,1,Oui
+10,37.0,Homme,76867.0,Sétif,Non,14,0, Oui 
+11,25.0,Homme,30673.0,Blida,Non,0,0,Non
+12,58.0,Femme,91954.0,Béjaïa,oui,13,5,Oui
+13,38.0,Homme,67789.0,Tlemcen,Oui,7,4,Oui
+14,59.0,FEMME,93373.0,Oran,OUI,23,0, Oui 
+15,29.0,Homme,60596.0,Blida,non,2,1, Oui 
+16,210.0,Femme,61752.0,Constatine,oui,17,4,Oui
+17,63.0,Femme,50234.0,Blida,Oui,7,0,Non
+18,38.0,Homme,64973.0,Sétif,Non,16,0,Oui
+19,32.0,Homme,58243.0,Béjaïa,OUI,9,2,Oui
+20,41.0,Homme,28785.0,Skikda,Non,1,0,Non
+21,,Homme,56237.0,Béjaïa,non,1,0,Oui
+22,60.0,Femme,84343.0,Annaba,Oui,13,3,oui
+23,63.0,Femme,127919.0,Béjaïa,Oui,28,1,Oui
+24,23.0,Homme,25000.0,Constantine, Non ,0,0,Non
+25,24.0,FEMME,43695.0,Annaba,Non,0,1,non
+26,30.0,femme,49996.0,Blida,oui,3,0,Oui
+27,,FEMME,79606.0,Alger,Oui,13,5,Oui
+28,47.0,Femme,92161.0,Annabaa,Oui,25,4,Oui
+29,49.0,Homme,64318.0,Annaba,Non,8,0,Oui
+30,57.0,Homme,61738.0,Tlemcen,NON,3,0,non
+31,37.0,homme,80826.0,Béjaïa,Oui,13,3,oui
+32,32.0,Femme,35586.0,Sétif,Non,0,1,Oui
+33,57.0,Femme,49445.0,Setiff, Oui ,9,0,OUI
+34,56.0,Homme,73746.0,Alger,oui,20,4,Oui
+35,55.0,Homme,52281.0, Constantine ,Non,3,0,Oui
+36,65.0,Homme,92856.0,Skikda,oui,25,4, Oui 
+37,27.0,Femme,63251.0,Skikda,Non,5,1,Oui
+38,,HOMME,59938.0,Oran ,Oui,8,2,OUI
+39,26.0,Homme,59708.0,Skikda,NON,3,0, Non 
+40,54.0,Femme,56872.0,Constantine,Non,8,1,Oui
+41,50.0,Femme,109858.0,Tlemcen,Oui,19,4,Oui
+42,64.0,Homme,51332.0,Constatine,Non,8,0, Oui 
+43,60.0,homme,86342.0,Sétif,Oui,21,2,Oui
+44,25.0,Homme,37132.0,Alger,Oui,3,1,Non
+45,38.0,homme,88154.0,Blida,Oui,14,0,Oui
+46,-5.0,Homme,63175.0,Tlemcen,Oui,5,1,Oui
+47,45.0,Homme,56767.0,Annaba,Oui,11,2,Oui
+48,48.0,Homme,41649.0,Oran,Non,7,0,OUI
+49,43.0,Femme,89263.0,Setiff,Oui,21,5,oui
+50,24.0,Femme,25000.0,Béjaïa,Non,0,0,Non
+51,35, Homme ,106512.0,Setiff,NON,25,1,Oui
+52,54.0,Femme,74808.0,Constantine,Non,21,1,OUI
+53,38.0,Homme,58096.0,Blida, Oui ,3,2,Oui
+54,54.0,Homme,119787.0,Annaba,oui,24,5, Oui 
+55,55.0,Homme,107265.0,Constantine,non,23,1,Oui
+56,64.0,Homme,100234.0,Setiff,Oui,19,2,OUI
+57,40.0,Homme,55554.0,Blida,oui,6,1,Oui
+57,40.0,Homme,55554.0,Blida,Oui,6,1,Oui
+59,60.0,FEMME,125952.0,Béjaïa,Oui,29,4,oui
+60,32.0,Homme,55780.0,Skikda,Oui,4,1,Oui
+61,36.0, Homme ,25000.0,Alger,oui,2,3,Oui
+62,26.0,Femme,60272.0,Skikda,Oui,3,5,Oui
+63,47.0,Homme,64995.0,Alger,non,4,0,Non
+64,36.0,Homme,79944.0,Béjaïa,Oui,12,1,Oui
+65,29.0,Femme,46450.0,Tlemcen,Non,2,1,Non
+66,18,Femme,123905.0,Béjaïa,Non,25,1,Oui
+67,37.0,Femme,96074.0,Annaba,Oui,15,0,Oui
+68,37.0,Femme,60952.0,Tlemcen,Oui,10,1,Oui
+69,31.0, Homme ,40188.0,Blida,Oui,1,3,OUI
+70,35.0,Femme,66278.0,Alger,non,6,1, Oui 
+71,44.0,Femme,73460.0,Tlemcen,Oui,12,4,Oui
+72,36.0,Femme,36887.0,Blida,Oui,3,3,Oui
+73,65.0,FEMME,70630.0,Oran, Non ,10,0,Non
+74,59.0,Homme,67123.0,Blida,Oui,5,3,oui
+75,38.0,Femme,53871.0,Béjaïa, Oui ,10,3,Oui
+76,48.0,Femme,93367.0,Béjaïa,oui,26,4,Oui
+77,44.0,Homme,74496.0,Alger,Non,20,0,Oui
+78,23.0,Homme,25000.0,Béjaïa,Non,0,0, Non 
+79,38.0,Femme,64707.0,Skikda,Non,5,0,Non
+80,32.0,femme,50924.0, Alger,Non,1,1,OUI
+81,34.0, Homme ,78106.0,Annaba,Oui,9,2,Oui
+82,60.0,homme,120691.0,Batna,Oui,36,5,Oui
+83,54.0,femme,37528.0,Béjaïa,Oui,0,2,Oui
+84,51.0,Homme,60543.0,Tlemcen,Non,13,1, Oui 
+85,56.0,Femme,125545.0,Skikda, Oui ,29,1,OUI
+86,150.0,FEMME,34981.0,Béjaïa, Non ,3,1,Non
+87,53.0,Femme,74952.0,Annaba,Oui,11,2,Oui
+88,60.0,Femme,115665.0,Tlemcen,NON,35,0,Oui
+89,48.0,Femme,76749.0,Béjaïa,OUI,17,3,Oui
+90,23.0,Homme,27522.0,Blida,Non,1,1,Non
+91,45.0,Femme,95794.0,Batna,oui,17,5,Oui
+92,44.0,FEMME,54094.0,Sétif,Oui,8,5,Oui
+93,29.0,Homme,33180.0,Béjaïa,Non,3,1,non
+94,34.0,Femme,42650.0,Oran ,Oui,3,5,Oui
+95,39.0,Homme,49264.0,Setiff,Oui,1,1,Oui
+96,53.0,Homme,47621.0,Sétif,oui,0,3,OUI
+97,,Femme,26476.0,Constantine,non,3,0, Non 
+98,65.0, Homme ,46777.0,,Non,9,0,Non
+99,29.0,Femme,53247.0,Blida,Non,3,1,OUI
+100,59.0,Femme,104265.0,Skikda,Oui,19,5,Oui
+101,35.0, Homme ,65281.0,Constantine,Oui,4,1,Oui
+102,32.0, Homme ,57524.0,Skikda, Oui ,6,0,Oui
+103,40.0,femme,31297.0,Setiff,Non,2,0,Oui
+104,56.0,Homme,54408.0,Oran,Oui,9,1, Oui 
+105,60.0,Femme,102149.0,Béjaïa,Oui,28,5,Oui
+106,39.0,Femme,57271.0,Skikda,oui,14,3,Oui
+107,60.0,Femme,,Annabaa,Non,1,0,Non
+107,60.0,Femme,25000.0,Annaba,Non,1,0,non
+109,39.0, Homme ,90601.0,,NON,13,1,Oui
+110,43.0,Femme,79855.0,Oran,Oui,21,5,OUI
+111,64.0,Femme,117404.0,Béjaïa,Oui,35,2,Oui
+112,47.0,HOMME,,Béjaïa,Oui,21,1, Oui 
+113,61.0,Femme,97382.0,Annabaa,Oui,28,1,Oui
+114,50.0,Femme,25000.0,Skikda,Non,3,0,Oui
+115,22.0,Femme,25000.0,Constantine,Non,0,0, Non 
+116,31.0,Femme,-12000.0,Sétif,Oui,4,3,Non
+117,37.0,Femme,47138.0,Annaba,NON,4,0,Non
+118,39.0,Femme,73275.0,Sétif,Non,10,1,Oui
+119,59.0,Femme,66264.0,Tlemcen,Oui,9,2,Oui
+120,56.0,Femme,118088.0,Annaba,Non,29,0,Oui
+121,42,Femme,30852.0,Béjaïa,Oui,0,3,Oui
+122,64.0,Homme,105426.0,Oran ,Oui,31,4, Oui 
+123,28.0,Femme,44468.0,Béjaïa,oui,0,1, Oui 
+124,63.0,Homme,52768.0,Setiff,oui,4,5,oui
+125,27.0,Femme,59971.0,Blida,NON,5,1,Non
+126,24.0,Homme,51363.0,Sétif,NON,0,0, Oui 
+127,28.0,Homme,29902.0,Sétif, Non ,3,0,Oui
+128,25.0,Femme,40565.0,Blida,Oui,2,4,Non
+129,65.0, Homme ,51473.0,Constantine,OUI,10,3,Oui
+130,37.0,femme,37216.0,Béjaïa,Oui,4,3,OUI
+131,22.0,FEMME,54407.0,Tlemcen,Oui,0,3,NON
+132,59.0,Femme,107390.0,Béjaïa,Non,27,0,Non
+133,52.0,Homme,55993.0,Skikda,OUI,7,2,Non
+134,40.0,Homme,63988.0,Alger,OUI,12,5,Oui
+135,25.0,Femme,31081.0,Skikda,Non,2,0,Non
+136,61.0,Femme,75172.0,Constantine,Non,8,0,Oui
+137,50.0,homme,87911.0,Oran,Oui,18,2,OUI
+138,,Homme,36661.0,Tlemcen, Non ,6,1, Oui 
+139,39.0,Homme,65578.0,Setiff,Oui,8,2,OUI
+140,51.0,Homme,36785.0,Blida,Non,4,1,Oui
+141,47.0,Homme,69164.0,Constantine,Oui,8,5,Oui
+142,38.0,Femme,50100.0,Annaba,Oui,11,4,oui
+143,57.0,Femme,94444.0,Constantiine,Oui,14,3,oui
+144,41.0,Femme,28160.0,Algre,non,3,1,Non
+145,29.0,Homme,54228.0,Oran,Non,3,1,Non
+146,56.0,Femme,99999.0,Constantine,NON,9,1,Non
+147,39.0,Homme,57238.0,Béjaïa,Oui,11,1,Oui
+148,28.0,Femme,64259.0,Batna,Oui,4,2,OUI
+149,29.0,Femme,56435.0,Annaba,Non,1,0,Oui
+150,43.0, Homme ,59000.0,Annabaa,Oui,4,4,OUI
+151,35.0,HOMME,34670.0,Skikda,Oui,5,1,non
+152,56.0,Femme,50204.0, Alger,Oui,11,2,oui
+153,37.0,Femme,25000.0,Sétif,OUI,0,5,Oui
+154,29.0,Homme,60378.0,Batna,Non,7,0,Oui
+155,36.0,Homme,86181.0,Tlemcen,Oui,11,5,Oui
+156,25.0,Femme,46936.0,,Non,3,1, Non 
+157,27.0,Femme,31721.0,Constantine,Oui,4,4,Non
+158,57.0,Femme,121150.0,Tlemcen, Oui ,24,4,Oui
+159,28.0, Homme ,70907.0,Tlemcen,Non,6,0, Oui 
+160,36.0,Femme,54720.0,Blida,OUI,5,0,OUI
+161,42.0,Femme,53003.0,Béjaïa,Oui,11,0,Oui
+162,28.0,Femme,36527.0,Tlemcen,Oui,6,4,Oui
+163,64.0, Homme ,111173.0,Blida,Non,26,0,Oui
+164,60.0,femme,82789.0,Skikda,Oui,22,1,OUI
+165,36.0,Homme,61455.0,Batna, Oui ,5,2,Oui
+166,30,Homme,110111.0,Setiff,Oui,35,2, Oui 
+167,41.0,Femme,43400.0,Oran,Non,11,1,Oui
+168,62.0,Homme,59765.0,Annaba,Oui,5,3,Oui
+169,45.0,femme,100258.0,Skikda,Oui,23,0,Oui
+170,61.0, Homme ,42832.0,Béjaïa,Oui,5,3,OUI
+171,48.0,Femme,,Constantine,Oui,6,0,Oui
+172,65.0,Femme,152721.0,Sétif, Oui ,33,3,Oui
+173,25.0,HOMME,32753.0,Annaba,Non,1,1,non
+174,29.0,homme,59223.0,Oran,OUI,7,4, Oui 
+175,54.0,femme,48022.0,Alger,Oui,4,3,Non
+176,42.0,Femme,90504.0,Blida,OUI,18,3,Oui
+177,42.0,Homme,97152.0,Batna,OUI,19,0,oui
+178,59.0,Femme,114154.0,Blida,Non,33,1,Oui
+179,32.0, Homme ,75499.0,Constatine,Oui,8,1,Non
+180,44.0,Femme,79679.0,Annaba,Oui,20,2,Oui
+181,60.0, Homme ,33609.0,Béjaïa,Oui,4,4,Oui
+182,50.0,Femme,132105.0,Batna,Oui,27,0,Oui
+183,62.0,Femme,99759.0,Alger,Oui,17,0,OUI
+184,50.0,Homme,37165.0,Setiff,Oui,1,0,Oui
+185,54.0,FEMME,135032.0,Tlemcen, Non ,29,0, Oui 
+186,58.0,Homme,109649.0,Béjaïa, Oui ,20,0, Oui 
+187,43.0, Homme ,100344.0,Oran,Oui,16,5,Oui
+188,50.0,Homme,67435.0,Setiff,Oui,11,2,Oui
+189,25.0,Femme,31606.0,Constantiine,non,0,1,non
+190,64.0,Homme,78341.0,Skikda,Oui,21,2,Oui
+191,63.0,Femme,72996.0,Constantine,Oui,8,3,Oui
+192,43.0,homme,117919.0,Tlemcen, Oui ,21,5,Oui
+193,45.0,Homme,63241.0,Oran,Non,11,1, Oui 
+194,,homme,61015.0,Oran,OUI,14,0,Oui
+195,56.0,Homme,113503.0,Orann,Oui,21,1,oui
+196,61.0,Homme,96863.0,Blida,oui,28,5,Oui
+197,50.0,Femme,111420.0,Annaba,Oui,24,2,Oui
+198,52.0,Homme,87453.0,Skikda,non,11,1,Oui
+199,46.0,Femme,38087.0,Skikda,Oui,5,2, Oui 
+199,46.0,Femme,38087.0,Skikda,OUI,5,2,Oui
+201,32.0,Femme, 65000 ,Oran,Non,7,0,non
+202,36.0,FEMME,74910.0,Alger,OUI,14,3,OUI
+203,37.0,FEMME,40570.0,Annaba,Oui,2,0,oui
+204,63.0,Femme,46017.0,Alger,Oui,9,3,OUI
+205,30.0,Femme,71327.0,Alger,non,7,0,Oui
+206,31.0,femme,31881.0,Annaba,Oui,1,0, Oui 
+207,62.0,femme,29265.0,Béjaïa,Oui,4,0,Oui
+208,58.0,Homme,56088.0,Blida,Oui,9,2,OUI
+209,48.0,Homme,116792.0,Constantine,OUI,21,2,OUI
+210,55.0,Homme,112810.0,Algre,Oui,24,2,Oui
+211,23.0,Femme,32596.0,Annaba,Non,0,0,Non
+212,43.0,Homme,36088.0,Tlemcen, Oui ,1,5, Oui 
+213,65.0,Femme,141401.0,Oran,Non,30,0,OUI
+214,51.0,Homme,50211.0,Alger,non,9,0,oui
+215,41.0,Femme,92024.0,Sétif,OUI,17,5,oui
+216,44.0,Homme,91753.0,Sétif,Oui,20,2,Oui
+217,47.0,Femme,68219.0,Oran , Oui ,12,3,Oui
+218,55.0,femme,52820.0,Constatine,Oui,5,1,Oui
+219,42.0,Homme,37490.0,Sétif,Oui,2,4,Oui
+220,32.0,Femme,54303.0,Alger,Oui,5,2,Oui
+221,49.0,FEMME,73759.0,Constantiine,Oui,20,3,Oui
+222,65.0,Homme,25000.0,Skikda,oui,1,3,Oui
+223,26.0,Homme,39733.0,Blida, Non ,2,0,Non
+224,65.0,Femme,103380.0,Béjaïa,Non,23,0,Oui
+225,47.0,FEMME,88264.0,Annabaa,Non,20,0,Oui
+226,53.0,Femme,48155.0,Setiff,oui,7,1,Non
+227,40.0,Femme,36037.0,Oran,Non,6,1,Oui
+228,50.0,Homme,129690.0,Batna,Oui,25,5,Oui
+229,56.0,FEMME,77322.0,Oran,non,19,0,oui
+230,34.0,Homme,51376.0,Alger,Oui,3,4,Oui
+231,57.0,Homme,29308.0,Sétif,Oui,5,5,OUI
+232,55.0,Femme,125676.0,Constantiine,oui,26,2,Oui
+233,50.0,femme,106905.0,Batna,Oui,21,4,Oui
+234,33.0,Homme,60955.0,Alger,non,6,0, Oui 
+235,32.0,Femme,41676.0,Tlemcen,Non,3,0,Oui
+236,62.0,Femme,74961.0,Sétif, Oui ,8,0,Oui
+237,32.0,Homme,59170.0,Skikda,Oui,2,4,Oui
+238,58.0,Homme,25000.0,Alger,Non,1,1,Oui
+239,58.0,Femme,45639.0,Tlemcen,Oui,1,2,Oui
+240,65.0,Femme,96723.0,Constantine,Oui,19,1,oui
+240,65.0,Femme,96723.0,Constantine,oui,19,1,Oui
+242,44.0,Femme,46283.0,Tlemcen,Oui,4,2,OUI
+243,29.0,FEMME,47247.0,Oran ,Oui,7,2,Non
+244,61.0,Femme,65466.0,Batna,Non,15,1,Oui
+245,32.0,Femme,64593.0,Béjaïa, Non ,8,1, Oui 
+246,47.0,Femme,,Skikda,oui,7,0,Oui
+247,60.0,Femme,99172.0,Algre,Non,18,1,OUI
+248,38.0,Femme,69982.0,Algre,Oui,12,4,Oui
+249,45.0,Femme,41319.0,Tlemcen,Oui,2,4,Oui
+250,61.0,HOMME,40336.0,Blida,Oui,8,2,Oui
+251,45.0,Homme,67483.0,Tlemcen,Oui,6,0,Oui
+252,30.0,Femme,65034.0,Béjaïa,oui,7,4,Oui
+253,61.0,Femme,65752.0,Skikda,OUI,10,2,oui
+254,54.0,Femme,98122.0,Alger, Oui ,19,5,Oui
+255,48.0,Femme,126239.0,Alger,Oui,25,2,Oui
+256,59.0,Homme,57241.0,Béjaïa,Oui,3,5,Oui
+257,46.0,Homme,88872.0, Alger,Oui,21,5,Oui
+258,23.0,Femme,40445.0,Oran,Non,1,0, Non 
+259,61.0,Femme,28049.0,Tlemcen,Oui,3,2,Non
+260,52.0,Femme,51349.0,Béjaïa,Non,10,1,Oui
+261,65.0,Femme,158731.0,Annaba,Non,39,1,Oui
+262,36.0,Femme,64940.0,Annaba,Oui,12,3,Oui
+263,44.0,Femme,44987.0,Skikda,Oui,9,3,non
+264,47.0,Femme,91599.0,Sétif,Oui,24,5,Oui
+265,50.0,Femme,110396.0,Annaba,Oui,23,4,Oui
+266,57.0,Femme,41158.0,Skikda,OUI,8,1,Oui
+267,64.0, Homme ,145259.0,Alger, Oui ,40,2,Oui
+268,28.0,Homme,46067.0,Oran,Non,0,1,Oui
+269,34.0,Femme,43704.0, Alger,Non,5,0, Oui 
+270,36.0,Homme,63473.0,Blida,Non,14,0,OUI
+271,24.0,Femme,25210.0,Setiff,non,1,0,NON
+272,60.0, Homme ,91649.0,Béjaïa,Non,21,1,Oui
+273,30.0,Femme,34636.0,Constantiine,Non,4,1, Non 
+274,33.0,Homme,65092.0,Sétif,Oui,11,1,Oui
+275,62.0,Femme,124769.0,Batna,Oui,27,5,OUI
+276,30.0,Femme,41256.0, Alger,Non,5,0,oui
+277,39.0,Femme,75172.0,Skikda,Oui,9,5,Oui
+278,37.0,Homme,49500.0,Sétif,oui,3,5,Oui
+279,41.0, Homme ,61087.0,Skikda,Oui,9,1,Oui
+280,51.0,FEMME,84994.0,Béjaïa,Non,13,0,Oui
+281,65.0,Homme,138278.0,Tlemcen,Oui,33,0, Oui 
+282,29.0,Homme,56532.0,Tlemcen,Oui,3,2,Non
+283,50.0,Homme,86461.0,Skikda,Oui,21,4,Oui
+284,25.0,Femme,46636.0,Blida,Non,1,0,Non
+284,25.0,Femme,46636.0,Blida,Non,1,0,Non
+286,24.0,Femme,25000.0,Tlemcen, Non ,1,0,Non
+287,52.0,Homme,,Oran, Non ,9,1,Oui
+288,46.0,Femme,70618.0,Constantiine,OUI,12,5,Oui
+289,30.0,Femme,25000.0,Tlemcen, Non ,1,0,Non
+290,36.0,Homme,47489.0,Sétif, Oui ,12,5,Oui
+291,56.0,Femme,68220.0,Béjaïa,Oui,14,2,oui
+292,29.0,homme,68299.0,Alger,Oui,6,0,Oui
+293,24.0,Femme,60041.0,Alger,Oui,2,0,oui
+294,36.0,Homme,49699.0,Oran,Oui,12,2,oui
+295,58.0,femme,157185.0,Batna,Oui,36,1,Oui
+296,55.0,Homme,107693.0,Sétif,Oui,26,4,Oui
+297,33.0,femme,66481.0, Alger, Non ,8,1,Non
+298,42.0,Femme,58779.0,Sétif,Oui,13,4,Oui
+299,36.0,Femme,58460.0,Béjaïa,Non,13,1,non
+300,57.0,HOMME,97915.0,Sétif,OUI,24,5,Oui

@@ -1,0 +1,38 @@
+person = {
+    "age" : "25" ,
+    "name" : "yasmina" , 
+    "city" : "paris" 
+}
+print (person["age"])
+print (person.get("name"))
+#.get we mostly use it bc 
+
+# #adding  
+
+person["city"] = "paris" 
+
+4#removing 
+
+del person ["ville"]
+print (person) 
+# vider 
+person.clear
+
+#parcourir un dict 
+for cle in person :
+    print (cle) 
+
+for valeur in person.values() :
+    print (valeur) 
+#parcourir cle +value 
+for cle , valeur in person.items () :
+    print(cle, valeur)
+#dict in list 
+students= [
+    {"name" : "imed" , "age" : "19"},
+    {"name" : "karim" , "age" : "25"},
+    {"name" : "moha" , "age" : "18"}
+] 
+
+for student in students:
+    print(student["name"])

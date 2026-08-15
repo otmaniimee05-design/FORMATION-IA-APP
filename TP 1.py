@@ -1,0 +1,6 @@
+print ("Hello World") 
+name =input("Enter your name: ")
+ville =input("Enter your city: ")
+age =input("Enter your age: ") 
+print ("\n---presentation---")
+int(42.7)
