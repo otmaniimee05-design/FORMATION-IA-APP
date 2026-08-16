@@ -1,6 +1,7 @@
-Flask
-tensorflow
-Pillow
-numpy
-gunicorn
-werkzeug
+Flask==3.0.3
+tensorflow-cpu==2.15.0
+Pillow==10.3.0
+numpy==1.26.4
+gunicorn==22.0.0
+werkzeug==3.0.3
+h5py==3.11.0
