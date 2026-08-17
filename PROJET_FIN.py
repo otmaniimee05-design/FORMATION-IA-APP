@@ -120,6 +120,6 @@ try:
     plt.show()
     
     print(f"Probabilité Chien : {probabilite * 100:.2f}%")
-    print(" -> (Chien 🐶)" if probabilite > 0.5 else " -> (Chat 🐱)")
+    print(" -> (Chien )" if probabilite > 0.5 else " -> (Chat )")
 except Exception as e:
     print(f"Erreur lors du chargement de l'image : {e}")
